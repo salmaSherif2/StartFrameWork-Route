@@ -1,0 +1,15 @@
+.home{
+    background-color: #1abc9c;
+    text-align: center;
+    color: white;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: end;
+}
+.home  .content h2{
+    font-size: 2.5rem;
+    font-weight: 800;
+    
+}

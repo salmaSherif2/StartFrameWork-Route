@@ -1,0 +1,15 @@
+
+section{
+    background-color: #1abc9c;
+    align-items: center;
+    color: white;
+}
+.about{
+    /* padding-block:2rem ; */
+    margin-top: 3rem;
+    width: 80%;
+}
+p{
+    font-size: 13px;
+    /* font-weight: 300; */
+}
