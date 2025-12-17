@@ -1,16 +1,27 @@
-<div class="header">
+<div class="header navbar navbar-expand-lg">
     <div  class="nav-bar text-center   d-flex justify-content-between align-content-center">
         
-            <h1 class="w-50 text-start">
+        <div class="logo w-50">
+            <h1 class=" text-start">
                 <a routerLink="" >Start Framework</a>
             </h1>
+        </div>
         
-        
-            <ul class="d-flex  text-center  justify-content-between align-content-center align-items-center">
-                <li><a routerLink="about">ABOUT</a></li>
-                <li><a routerLink="portfolio">PORTFOLIO</a></li>
-                <li><a routerLink="contact">CONTACT</a></li>
+
+         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="links  collapse navbar-collapse  pt-3  text-center  text-center  " id="navbarSupportedContent">
+
+            <ul class="d-flex w-100  text-center navbar-nav  justify-content-between align-content-center align-items-center">
+                <li class="nav-item"><a  routerLink="about" 
+                routerLinkActive="active-link"  >ABOUT</a></li>
+                <li class="nav-item"><a  routerLink="portfolio" 
+                routerLinkActive="active-link"     >PORTFOLIO</a></li>
+                <li class="nav-item"><a routerLink="contact" routerLinkActive="active-link" >CONTACT</a></li>
             </ul>
+        </div>
         
     </div>
 </div>

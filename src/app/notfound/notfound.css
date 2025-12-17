@@ -1,0 +1,14 @@
+
+img{
+    width: 100%;
+}
+.notfound{
+    text-align: center;
+    padding-top: 30px;
+    background-color: #956;
+}
+
+.img-content{
+    /* margin-top: 150px; */
+    width: 100%;
+}

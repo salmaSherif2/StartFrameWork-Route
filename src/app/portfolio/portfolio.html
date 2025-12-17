@@ -6,12 +6,12 @@
             
 
             @for (x of numRow; track $index) {      
-                <div class="row d-flex justify-content-between align-content-center pb-3">
+                <div class="image-containeer row d-flex justify-content-between align-content-center pb-3">
 
                     @for (item of items; track $index) {
-                        <div class="img-content " >
+                        <div class="img-content  " >
                             <img  [src]="item" alt="img" class="w-100">
-                            <div  (click)="sayHi(item)" class="img-hover m-auto w-90 d-flex justify-content-center align-content-center align-items-center">
+                            <div  (click)="sayHi(item)" class="img-hover m-auto w-90  d-flex justify-content-center align-content-center align-items-center">
                                 
 <i   class="fa-solid fa-plus fa-5x  "></i>                                
                             </div>
@@ -29,7 +29,7 @@
 <div  class="clicked-content" [style.display]="flag==true?'none':'block'" >
     <div (click)="ChangeFlage()" class=" h-100  d-flex justify-content-center align-content-center align-items-center">
 
-         <div class="after-click w-25 m-auto ">
+        <div class="after-click w-25 m-auto ">
         <img  class="w-100" [src]="itemClicked" alt="imgClicked">
     </div>
 

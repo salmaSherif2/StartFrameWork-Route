@@ -17,6 +17,7 @@ input{
     display: block;
     width: 100%;
     border: none;
+    outline: none;
     border-bottom: 1px gray solid;
 }
 .contact-content{
@@ -29,4 +30,7 @@ button{
     border: none;
     border-radius: 10px;
     
+}
+button:hover{
+    background-color: #1abc76 ;
 }

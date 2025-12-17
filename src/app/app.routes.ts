@@ -20,6 +20,7 @@ export const routes: Routes = [
 {path:'',component:Home},
 {path:"about",component:About},
 {path:"contact",component:Contact},
-{path:"portfolio",component:Portfolio}
+{path:"portfolio",component:Portfolio},
+{path:"**",component:Notfound}
 
 ];

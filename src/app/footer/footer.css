@@ -1,6 +1,5 @@
 *{
         color: #fff;
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 /* ---------------------Footer-content---------------- */
 .footer-content{
@@ -33,4 +32,24 @@ ul li{
     background-color: #1a252f;
     padding-block: 20px;
     text-align: center;
+} 
+
+
+
+/* Responsive Layout  */
+@media screen  and (max-width:700px ) {
+    
+
+    .containeer{
+        flex-wrap: wrap;
+    }
+
+    .containeer  >div{
+        margin-block: 0.25rem;
+        width: 100%;
+        border-bottom: 1px solid black;
+    }
+
 }
+
+

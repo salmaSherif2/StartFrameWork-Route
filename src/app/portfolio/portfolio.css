@@ -31,22 +31,42 @@ img{
 }
 .img-content:hover  .img-hover{
     opacity: 1;
-   
+
 }
 i{
     color: white;
 }
 
-
 /* Clicked Div */
 
-/* .clicked-content{
-    position: absolute;
+.clicked-content{
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
     bottom: 0;
-    height: 100%;
+    
     z-index: 99999999999999999999999;
     background-color:#1aacbc63;
-} */
+}
+
+
+/* Responsive LAyout  */
+
+@media screen and (max-width:700px) {  
+    section{
+        padding-top: 75rem;
+        /* background-color: #945; */
+    }
+    .image-containeer{
+        /* background-color: red; */
+        flex-wrap: wrap;
+    }
+    .img-content{
+        padding-block: 5px;
+        margin: auto;
+        /* background-color: tomato; */
+        width: 75%;
+    }
+
+}

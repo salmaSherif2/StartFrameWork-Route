@@ -2,7 +2,7 @@
 *{
     font-family: sans-serif;
     box-sizing: border-box;
-    /* position: relative; */
+    
 }
 /* Icons Start white color */
 .starIcon{
@@ -24,6 +24,7 @@
     top: 45%;
     width: 15%;
 }
+
 /* Star Icon V2  */
 .starIconv2{
     position: relative;
@@ -44,11 +45,11 @@
     top: 45%;
     width: 15%;
 }
+
 /* Section Routing  */
 section{
     text-align: center;
     height: 90vh;
-    /* background-color: #985; */
     display: flex;
     justify-content: center;
     align-items: end;
@@ -61,24 +62,5 @@ h2{
 }
 
 
-/* Clicked Div Portfolio
-.clicked-content{
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 99999999999999999999999;
-    background-color: tomato;
-} */
 
-.clicked-content{
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    /* height: 100%; */
-    z-index: 99999999999999999999999;
-    background-color:#1aacbc63;
-}
+

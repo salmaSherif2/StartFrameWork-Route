@@ -11,7 +11,7 @@
 }
 /* ---------------------Navbar---------------- */
 .nav-bar{
-    padding: 30px 20px;
+    padding: 2rem 1rem;
     width: 85%;
     margin: auto;
     
@@ -34,5 +34,44 @@ a{
 .header h1 a{
     font-size: 32px;
     font-weight: 700;
+
+}
+
+
+
+
+
+
+.active-link{
+    background-color: #1abc9c;
+    border-radius:8px ;
+}
+
+
+/* Responsive Layout  */
+
+@media screen and (max-width:700px) {
+    
+    .header{
+        position: relative;
+    }
+
+
+
+    .nav-bar{
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    ul{
+        flex-wrap: wrap;
+    }
+    ul li{
+        width: 100%;
+        font-size: 1.25rem;
+        padding-block: 0.25rem;
+        text-align: start;
+    }
+
 
 }
